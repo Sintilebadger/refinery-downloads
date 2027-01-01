@@ -22,7 +22,7 @@ Fresh installs start with Filter off and no rules. Add your rules and turn **Fil
 
 Settings stay in your browser. Enabling the active player minimum sends game IDs to Roblox for public player counts. Missing statistics are skipped.
 
-Use **Reset to defaults** to clear all rules and turn filtering off. To pause without losing your rules, use the **Filter** switch instead.
+Choose **Reset to defaults** and confirm with **Reset** to clear all rules and turn filtering off. To pause without losing your rules, use the **Filter** switch instead.
 
 ## Update or remove
 
