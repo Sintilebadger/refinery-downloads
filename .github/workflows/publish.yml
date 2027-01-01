@@ -1,0 +1,24 @@
+name: Publish extension ZIP
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Validate and publish the tagged ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          unzip -tq Refinery.zip
+          version=$(unzip -p Refinery.zip manifest.json | jq -er '.version')
+          [[ "$GITHUB_REF_NAME" == "v$version" ]]
+          sha256sum Refinery.zip > SHA256SUMS.txt
+          gh release create "$GITHUB_REF_NAME" Refinery.zip SHA256SUMS.txt --verify-tag \
+            --title "Refinery for Roblox $GITHUB_REF_NAME" --notes-file RELEASE.md

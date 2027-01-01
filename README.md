@@ -1,0 +1,31 @@
+# Refinery for Roblox
+
+Hide or dim games on Roblox Home and in search results. Filter by title phrases, all caps, emojis, rating or active player count.
+
+**[Download Refinery.zip](https://github.com/Sintilebadger/refinery-downloads/releases/latest/download/Refinery.zip)** · [Release notes and checksums](https://github.com/Sintilebadger/refinery-downloads/releases/latest) · [Privacy policy](https://sintilebadger.github.io/refinery-privacy/)
+
+## Install in desktop Edge or Chrome
+
+This is an unpacked extension. It requires Developer mode and manual updates. Install only if you trust the publisher. The extension can read and change pages on roblox.com and www.roblox.com.
+
+1. Download **Refinery.zip** above. On the Releases page choose that file, not GitHub's automatically generated source archives.
+2. Extract the ZIP to a permanent folder such as `Documents/Refinery`. Keep this folder after installation.
+3. Enter `edge://extensions` in Microsoft Edge or `chrome://extensions` in Google Chrome.
+4. Turn on **Developer mode**, then select **Load unpacked**. Choose the extracted folder containing `manifest.json`.
+5. Refresh Roblox Home. Open **Refinery** from the browser's Extensions menu and pin it for easy access.
+
+If your browser is managed and blocks this feature, contact your administrator.
+
+## Choose your filters
+
+The default rule hides games with `+1` in the title. Enter one phrase per line or clear the box. Choose **Hide** or **Dim** and save. The switches apply immediately. Any matching rule triggers the chosen action. Open **Filtered games** to see why a title matched.
+
+Settings stay in your browser. Enabling the active player minimum sends game IDs to Roblox for public player counts. Missing statistics are skipped.
+
+## Update or remove
+
+Download the latest ZIP and replace the extension files in the same folder. Use **Reload** on the Refinery card in your extensions page, then refresh Roblox. Keep the same folder path to preserve your settings. To uninstall, select **Remove** on that card.
+
+[Report an issue](https://github.com/Sintilebadger/refinery-downloads/issues). Please omit account information and private details.
+
+Refinery is independent and is not affiliated with Roblox Corporation.
