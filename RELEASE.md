@@ -2,4 +2,4 @@ Download **Refinery.zip** below and extract it into a permanent folder. Open `ed
 
 [Full installation and update instructions](https://github.com/Sintilebadger/refinery-downloads#install-in-desktop-edge-or-chrome)
 
-This first GitHub release includes title, emoji, all caps, rating and active player filters, adjustable dimming, and a list of matching games. Updates are manual.
+Version 0.7.0 adds Show only matches, per-keyword case sensitivity, automatic saving and a filtered games list grouped by reason. Updates are manual.
