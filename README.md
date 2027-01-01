@@ -22,6 +22,8 @@ Fresh installs start with Filter off and no rules. Add your rules and turn **Fil
 
 Settings stay in your browser. Enabling the active player minimum sends game IDs to Roblox for public player counts. Missing statistics are skipped.
 
+Use **Reset to defaults** to clear all rules and turn filtering off. To pause without losing your rules, use the **Filter** switch instead.
+
 ## Update or remove
 
 Download the latest ZIP and replace the extension files in the same folder. Use **Reload** on the Refinery card in your extensions page, then refresh Roblox. Keep the same folder path to preserve your settings. To uninstall, select **Remove** on that card.
