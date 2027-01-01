@@ -18,7 +18,7 @@ If your browser is managed and blocks this feature, contact your administrator.
 
 ## Choose your filters
 
-The default rule hides games with `+1` in the title. Enter one phrase per line or clear the box. Check **Case sensitive** for individual keywords. Choose **Hide matches**, **Dim matches** or **Show only matches**. All settings save automatically. Any matching rule triggers the chosen action. Open **Filtered games** to see why a title matched.
+Fresh installs start with Filter off and no rules. Add your rules and turn **Filter** on to apply them. Check **Case sensitive** for individual keywords. Choose **Hide matches**, **Dim matches** or **Show only matches**. All settings save automatically. Any matching rule triggers the chosen action. Open **Filtered games** to see why a title matched.
 
 Settings stay in your browser. Enabling the active player minimum sends game IDs to Roblox for public player counts. Missing statistics are skipped.
 
