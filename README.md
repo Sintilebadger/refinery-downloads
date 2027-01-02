@@ -20,13 +20,15 @@ If your browser is managed and blocks this feature, contact your administrator.
 
 Fresh installs start with Filter off and no rules. Add your rules and turn **Filter** on to apply them. Check **Case sensitive** for individual keywords. Choose **Hide matches**, **Dim matches** or **Show only matches**. All settings save automatically. Any matching rule triggers the chosen action. Open **Filtered games** to see why a title matched.
 
-Settings stay in your browser. Enabling the active player minimum sends game IDs to Roblox for public player counts. Missing statistics are skipped.
+Settings stay in your browser. Genre and player filters request public game data from Roblox using game IDs. Refinery checks GitHub for new releases without sending your filter settings or game IDs.
 
 Choose **Reset to defaults** and confirm with **Reset** to clear all rules and turn filtering off. To pause without losing your rules, use the **Filter** switch instead.
 
 ## Update or remove
 
-Download the latest ZIP and replace the extension files in the same folder. Use **Reload** on the Refinery card in your extensions page, then refresh Roblox. Keep the same folder path to preserve your settings. To uninstall, select **Remove** on that card.
+Starting with v0.10.0, Refinery checks GitHub every six hours. A **NEW** badge appears when an update is available. Select **Download ZIP** in the popup or use the link above.
+
+Extract the latest ZIP and replace the extension files in the same folder. Use **Reload** on the Refinery card in your extensions page, then refresh Roblox. Keep the same folder path to preserve your settings. To uninstall, select **Remove** on that card.
 
 [Report an issue](https://github.com/Sintilebadger/refinery-downloads/issues). Please omit account information and private details.
 

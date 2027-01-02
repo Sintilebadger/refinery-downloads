@@ -2,10 +2,10 @@ Download **Refinery.zip** below and extract it into a permanent folder. Open `ed
 
 [Full installation and update instructions](https://github.com/Sintilebadger/refinery-downloads#install-in-desktop-edge-or-chrome)
 
-## New in v0.9.0
+## New in v0.10.0
 
-- Choose **Full word** for each keyword to match “cat” in “Cat World” while skipping “Catapult”. Existing keywords keep their matching settings.
-- Turn on **Exclude ads** to filter sponsored placements, including cards without standard game links. Regular recommendations of the same game can still appear.
-- Editing a setting automatically turns filtering on and applies your changes to open Roblox pages.
+Refinery checks GitHub for newer stable releases every six hours while your browser runs. When an update is available, look for **NEW** on the extension icon and choose **Download ZIP** in the popup.
+
+The checker starts with this version. If you use v0.9.0 or earlier, download **Refinery.zip** below to get it. Installation remains manual.
 
 To update, extract the ZIP over your existing extension folder, reload Refinery on the extensions page, then refresh Roblox.
