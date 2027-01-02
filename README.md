@@ -1,6 +1,6 @@
 # Refinery for Roblox
 
-Hide or dim games on Roblox Home and in search results. Filter by genre, subgenre, title phrases, all caps, emojis, rating or active player count.
+Hide or dim games on Roblox Home and in search results. Filter by genre, subgenre, keywords, whole words, all caps, emojis, ad labels, rating or active player count.
 
 **[Download Refinery.zip](https://github.com/Sintilebadger/refinery-downloads/releases/latest/download/Refinery.zip)** · [Release notes and checksums](https://github.com/Sintilebadger/refinery-downloads/releases/latest) · [Privacy policy](https://sintilebadger.github.io/refinery-privacy/)
 

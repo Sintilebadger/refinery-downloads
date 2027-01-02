@@ -2,4 +2,10 @@ Download **Refinery.zip** below and extract it into a permanent folder. Open `ed
 
 [Full installation and update instructions](https://github.com/Sintilebadger/refinery-downloads#install-in-desktop-edge-or-chrome)
 
-Version 0.8.0 adds Include only and Exclude modes for genres and individual subgenres. Selecting a genre activates filtering automatically. Genre lookups use Roblox game IDs and require no new browser permissions. Updates are manual.
+## New in v0.9.0
+
+- Choose **Full word** for each keyword to match “cat” in “Cat World” while skipping “Catapult”. Existing keywords keep their matching settings.
+- Turn on **Exclude ads** to filter sponsored placements, including cards without standard game links. Regular recommendations of the same game can still appear.
+- Editing a setting automatically turns filtering on and applies your changes to open Roblox pages.
+
+To update, extract the ZIP over your existing extension folder, reload Refinery on the extensions page, then refresh Roblox.
