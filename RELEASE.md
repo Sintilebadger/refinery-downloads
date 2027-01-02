@@ -2,4 +2,4 @@ Download **Refinery.zip** below and extract it into a permanent folder. Open `ed
 
 [Full installation and update instructions](https://github.com/Sintilebadger/refinery-downloads#install-in-desktop-edge-or-chrome)
 
-Version 0.7.3 asks for confirmation before resetting filters. Cancel is focused by default and keeps your settings unchanged. Updates are manual.
+Version 0.8.0 adds Include only and Exclude modes for genres and individual subgenres. Selecting a genre activates filtering automatically. Genre lookups use Roblox game IDs and require no new browser permissions. Updates are manual.
